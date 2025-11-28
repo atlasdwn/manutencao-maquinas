@@ -1,0 +1,7 @@
+{
+  "name": "manutencao-maquinas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
